@@ -1,0 +1,43 @@
+{
+  "dataset": "synthetic_saas_ops_2026",
+  "is_synthetic": true,
+  "row_count": 1152,
+  "sql_python_parity_ok": true,
+  "total_net_usd": 351296.5,
+  "total_refund_usd": 1964.5,
+  "refund_rate_pct": 0.56,
+  "by_region": [
+    {
+      "region": "APAC",
+      "order_count": 288,
+      "gross_usd": 87736.0,
+      "refund_usd": 375.1,
+      "net_usd": 87360.9,
+      "total_seats": 864
+    },
+    {
+      "region": "EU",
+      "order_count": 288,
+      "gross_usd": 87503.0,
+      "refund_usd": 391.2,
+      "net_usd": 87111.8,
+      "total_seats": 857
+    },
+    {
+      "region": "MEA",
+      "order_count": 288,
+      "gross_usd": 89362.0,
+      "refund_usd": 643.1,
+      "net_usd": 88718.9,
+      "total_seats": 868
+    },
+    {
+      "region": "US",
+      "order_count": 288,
+      "gross_usd": 88660.0,
+      "refund_usd": 555.1,
+      "net_usd": 88104.9,
+      "total_seats": 860
+    }
+  ]
+}

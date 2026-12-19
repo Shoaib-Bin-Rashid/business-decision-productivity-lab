@@ -1,0 +1,168 @@
+[
+  {
+    "id": "task_01",
+    "file": "task_01_trial_balance.xlsx",
+    "category": "financial_qa",
+    "expected_total": 100000,
+    "formula_cell": "B7",
+    "formula": "=SUM(B2:B6)"
+  },
+  {
+    "id": "task_02",
+    "file": "task_02_budget_variance.xlsx",
+    "category": "financial_qa",
+    "expected_total": -4500,
+    "formula_cell": "D6",
+    "formula": "=SUM(D2:D5)"
+  },
+  {
+    "id": "task_03",
+    "file": "task_03_fx_conversion.xlsx",
+    "category": "financial_qa",
+    "expected_total": 6061.0,
+    "formula_cell": "E6",
+    "formula": "=SUM(E2:E5)"
+  },
+  {
+    "id": "task_04",
+    "file": "task_04_ar_aging.xlsx",
+    "category": "financial_qa",
+    "expected_total": 3300,
+    "formula_cell": "C6",
+    "formula": "=SUMIF(B2:B5,\">60\",C2:C5)"
+  },
+  {
+    "id": "task_05",
+    "file": "task_05_cashflow_waterfall.xlsx",
+    "category": "financial_qa",
+    "expected_total": 29000,
+    "formula_cell": "E4",
+    "formula": "=B4+C4-D4"
+  },
+  {
+    "id": "task_06",
+    "file": "task_06_cohort_retention.xlsx",
+    "category": "operations_kpi",
+    "expected_total": 0.7567,
+    "formula_cell": "E5",
+    "formula": "=AVERAGE(E2:E4)"
+  },
+  {
+    "id": "task_07",
+    "file": "task_07_inventory_reorder.xlsx",
+    "category": "operations_kpi",
+    "expected_total": 2,
+    "formula_cell": "G5",
+    "formula": "=COUNTIF(G2:G4,\"REORDER\")"
+  },
+  {
+    "id": "task_08",
+    "file": "task_08_sla_breach.xlsx",
+    "category": "operations_kpi",
+    "expected_total": 0.5,
+    "formula_cell": "E6",
+    "formula": "=AVERAGE(E2:E5)"
+  },
+  {
+    "id": "task_09",
+    "file": "task_09_mrr_waterfall.xlsx",
+    "category": "operations_kpi",
+    "expected_total": 24500,
+    "formula_cell": "B7",
+    "formula": "=SUM(B2:B6)"
+  },
+  {
+    "id": "task_10",
+    "file": "task_10_marketing_cac_ltv.xlsx",
+    "category": "operations_kpi",
+    "expected_total": 122.22,
+    "formula_cell": "D5",
+    "formula": "=B5/C5"
+  },
+  {
+    "id": "task_11",
+    "file": "task_11_sumifs_rollup.xlsx",
+    "category": "lookup_validation",
+    "expected_total": 3000,
+    "formula_cell": "C7",
+    "formula": "=SUMIFS(C2:C6,A2:A6,\"APAC\",B2:B6,\"Pro\")"
+  },
+  {
+    "id": "task_12",
+    "file": "task_12_index_match_pricing.xlsx",
+    "category": "lookup_validation",
+    "expected_total": 416,
+    "formula_cell": "D6",
+    "formula": "=SUM(D2:D5)"
+  },
+  {
+    "id": "task_13",
+    "file": "task_13_countifs_defects.xlsx",
+    "category": "lookup_validation",
+    "expected_total": 2,
+    "formula_cell": "C7",
+    "formula": "=COUNTIFS(A2:A6,\"Auth\",B2:B6,\"High\",C2:C6,\"Open\")"
+  },
+  {
+    "id": "task_14",
+    "file": "task_14_data_validation.xlsx",
+    "category": "lookup_validation",
+    "expected_total": 24,
+    "formula_cell": "C4",
+    "formula": "=SUM(C2:C3)",
+    "validation_count": 2
+  },
+  {
+    "id": "task_15",
+    "file": "task_15_duplicate_sku.xlsx",
+    "category": "lookup_validation",
+    "expected_total": 4,
+    "formula_cell": "C7",
+    "formula": "=COUNTIF(C2:C6,\"DUP\")"
+  },
+  {
+    "id": "task_16",
+    "file": "task_16_qa_hardcoded_override.xlsx",
+    "category": "spreadsheet_qa_defect",
+    "defect_kind": "hardcoded_total_override",
+    "expected_total": 1500,
+    "fixed_formula": "=SUM(B2:B4)",
+    "flawed_cell_value": 1400
+  },
+  {
+    "id": "task_17",
+    "file": "task_17_qa_off_by_one_sum.xlsx",
+    "category": "spreadsheet_qa_defect",
+    "defect_kind": "off_by_one_range",
+    "expected_total": 2100,
+    "fixed_formula": "=SUM(B2:B5)",
+    "flawed_cell_value": "=SUM(B2:B4)"
+  },
+  {
+    "id": "task_18",
+    "file": "task_18_qa_sign_flip_expense.xlsx",
+    "category": "spreadsheet_qa_defect",
+    "defect_kind": "expense_sign_flip",
+    "expected_total": 3000,
+    "fixed_formula": "=B2-B3",
+    "flawed_cell_value": "=B2+B3"
+  },
+  {
+    "id": "task_19",
+    "file": "task_19_qa_stale_fx_rate.xlsx",
+    "category": "spreadsheet_qa_defect",
+    "defect_kind": "stale_fx_rate",
+    "expected_total": 2160,
+    "fixed_formula": "=B2*C2",
+    "flawed_cell_value": "=B2*1.00"
+  },
+  {
+    "id": "task_20",
+    "file": "task_20_qa_unbalanced_recon.xlsx",
+    "category": "spreadsheet_qa_defect",
+    "defect_kind": "unbalanced_recon_check",
+    "expected_total": 0,
+    "fixed_formula": "=B2-C2",
+    "flawed_cell_value": "=B2-C2+50"
+  }
+]
